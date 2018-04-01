@@ -2,10 +2,10 @@ Welcome to the SeriousRP wiki !
 
 Here you can find many page on the plugin :)
 
-**COMMANDS AND PERMISSIONS**
+**COMMANDS AND PERMISSIONS**<br />
 [https://github.com/stan1712/SeriousRP/wiki/Commands-and-permissions](https://github.com/stan1712/SeriousRP/wiki/Commands-and-permissions)
 
-**CRAFTING RECIPES**
+**CRAFTING RECIPES**<br />
 [https://github.com/stan1712/SeriousRP/wiki/Crafting-Recipes](https://github.com/stan1712/SeriousRP/wiki/Crafting-Recipes)
 
 ***
