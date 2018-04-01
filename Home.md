@@ -6,7 +6,7 @@ Here you can find many page on the plugin :)
 -- Soon... --
 
 **CRAFTING RECIPES**
--- Soon... --
+[https://github.com/stan1712/SeriousRP/wiki/Crafting-Recipes](https://github.com/stan1712/SeriousRP/wiki/Crafting-Recipes)
 
 **CONTACT**
 Our Discord : [https://discord.gg/DkQSQa7](https://discord.gg/DkQSQa7)
