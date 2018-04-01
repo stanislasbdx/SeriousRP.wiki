@@ -5,7 +5,7 @@ Here you can find many page on the plugin :)
 **COMMANDS AND PERMISSIONS**
 -- Soon... --
 
-**SYSTEM**
+**CRAFTING RECIPES**
 -- Soon... --
 
 **CONTACT**
