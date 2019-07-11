@@ -4,7 +4,7 @@ _/seriousrp help_ > Shows the help page
 _/seriousrp version_ > Shows the version of this plugin
 _/seriousrp discord_ > Show the discord invite link
 _/seriousrp status_ > Show states of SRP's modules
-_(you can type /srp instead of /seriousrp)
+_(you can type /srp instead of /seriousrp)_
 
 ## Teleportation commands : 
 _/srtp_ > Be able to teleportate randomly
