@@ -47,3 +47,10 @@
 * 4 Rotten Flesh
 
 ![Oops, this image doesn't want to load...](http://hbrg.stan1712.com/drop/seriousrp/leather_recipe.png)
+
+***
+# Packed Ice
+## Ingredients
+* 4 Ice Block
+
+![Oops, this image doesn't want to load...](http://hbrg.stan1712.com/drop/seriousrp/packedice_recipe.png)
