@@ -40,3 +40,10 @@
 * 1 Sugar
 
 ![Oops, this image doesn't want to load...](http://hbrg.stan1712.com/drop/seriousrp/gunpowder_recipe.png)
+
+***
+# Leather
+## Ingredients
+* 4 Rotten Flesh
+
+![Oops, this image doesn't want to load...](http://hbrg.stan1712.com/drop/seriousrp/leather_recipe.png)
